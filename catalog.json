@@ -1,0 +1,15 @@
+{
+  "category": "music",
+  "short_description": "Harmonic mixing for DJs: what can I mix next? Set the playing track's key and tempo; the wheel lights the keys that mix.",
+  "description": "Key Wheel is a harmonic mixing tool for DJs: it helps you mix in key, moving from one track to the next in a compatible key, at a tempo your pitch fader can reach. It answers one question while you DJ: what can I mix next?\n\nSet the key and tempo of the track that is playing. The BUSY Bar shows the keys that blend with it and the range of tempos your pitch fader can reach.\n\n## What it shows\n\n- **The wheel**: the twelve key positions laid out like the hours of a clock, minor keys on the inner ring and major keys on the outer one. The playing key is white, and the keys that mix with it light up in their own colors.\n- **MIX page**: the safe moves, each behind a small sign. One step down the wheel, one step up, and the minor/major swap.\n- **BOOST page**: the bolder moves. Two steps up or one semitone up, which lift the energy, and the diagonal move when it is switched on.\n- **BPM page**: the playing tempo, a dot that beats in time with it, and the slowest and fastest track your pitch range can match to it. The back display adds the half- and double-time ranges.\n\nEvery key has its own color, and neighbours on the wheel have neighbouring hues, so a good match also looks like one.\n\n## Controls\n\n- **Wheel**: change the key, or the tempo on the BPM page. Turn fast to move the tempo in steps of 5.\n- **Start/Pause**: swap minor and major, or tap the beat on the BPM page to set the tempo.\n- **OK**: switch between MIX and BOOST, or go back to MIX from BPM.\n- **Hold OK**: go to the BPM page.\n- **Back**: return to the MIX page, or leave the app from it.\n\nThe back display shows a larger wheel with its positions numbered, and lists every suggested key with what the move does.\n\n## Settings\n\n- **Key names**: number-letter (8A), musical (Am) or number with m and d (1m).\n- **Pitch range**: 6%, 10% or 16%, to match your decks.\n- **Energy boosts** and **Diagonal moves**: switch the bolder suggestions on or off.\n- **Sounds**: a soft note when the tempo can go no further.\n- **Show tips**: show the hint cards once, or every time the app opens.\n\nA change made in the BUSY Bar's web page shows within a few seconds, without restarting the app.\n\nKey Wheel works offline, needs no account and sends nothing anywhere. It remembers the last track between launches.\n\n## Support\n\nQuestions, bugs and ideas: https://github.com/DeepShift-Dev/busybar-key-wheel/issues",
+  "changelog": "First release: a clock-face key wheel, MIX, BOOST and BPM pages, tap tempo on Start/Pause with a beat dot, three key notations, and a back display that names every move.",
+  "screenshots": [
+    "screenshots/front-1.png",
+    "screenshots/front-2.png",
+    "screenshots/front-3.png"
+  ],
+  "back_screenshots": [
+    "screenshots/back-1.png",
+    "screenshots/back-2.png"
+  ]
+}

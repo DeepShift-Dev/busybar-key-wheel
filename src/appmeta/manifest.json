@@ -1,0 +1,10 @@
+{
+  "format_version": 1,
+  "id": "io.github.deepshift-dev.keywheel",
+  "name": "Key Wheel",
+  "version": "1.0.0",
+  "api_version": "27.14.0",
+  "heap_size_kib": 128,
+  "description": "Harmonic mixing helper for DJs: compatible keys and tempo range at a glance.",
+  "author": "DeepShift-Dev"
+}

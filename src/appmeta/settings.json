@@ -1,0 +1,80 @@
+{
+  "format_version": 1,
+  "version": 5,
+  "fields": {
+    "notation": {
+      "type": "enum",
+      "label": "Key names",
+      "description": "How keys are written: number and letter (8A, 8B), musical (Am, C), or number with m and d (1m, 1d).",
+      "default": "alphanumeric",
+      "options": [
+        {
+          "value": "alphanumeric",
+          "label": "8A / 8B"
+        },
+        {
+          "value": "musical",
+          "label": "Am / C"
+        },
+        {
+          "value": "numeric",
+          "label": "1m / 1d"
+        }
+      ]
+    },
+    "pitch_range": {
+      "type": "enum",
+      "label": "Pitch range",
+      "description": "How far your decks' pitch faders go. Sets the tempo window on the BPM page.",
+      "default": "6",
+      "options": [
+        {
+          "value": "6",
+          "label": "6%"
+        },
+        {
+          "value": "10",
+          "label": "10%"
+        },
+        {
+          "value": "16",
+          "label": "16%"
+        }
+      ]
+    },
+    "boosts": {
+      "type": "boolean",
+      "label": "Energy boosts",
+      "description": "On: the BOOST page shows the two moves that lift the energy. Off: it leaves them out; with Diagonal moves off too, there is no BOOST page.",
+      "default": true
+    },
+    "diagonal": {
+      "type": "boolean",
+      "label": "Diagonal moves",
+      "description": "On: the BOOST page also shows the diagonal move, one step and a swap at once, such as 8A to 9B or 8B to 7A.",
+      "default": false
+    },
+    "sounds": {
+      "type": "boolean",
+      "label": "Sounds",
+      "description": "On: a soft low note when the tempo can go no further (40 or 240 BPM). The number dims there either way.",
+      "default": true
+    },
+    "show_tips": {
+      "type": "enum",
+      "label": "Show tips",
+      "description": "Once: the tips show the first time the app opens. Always: they show every time it opens.",
+      "default": "once",
+      "options": [
+        {
+          "value": "once",
+          "label": "Once"
+        },
+        {
+          "value": "always",
+          "label": "Always"
+        }
+      ]
+    }
+  }
+}
